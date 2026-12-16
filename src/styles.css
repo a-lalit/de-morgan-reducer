@@ -1,0 +1,41 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0c0e11;
+  --color-surface: #14181d;
+  --color-surface-2: #1c2228;
+  --color-fg: #e7ece9;
+  --color-muted: #93a099;
+  --color-faint: #6d7872;
+  --color-accent: #7ec8bc;
+  --color-accent-dim: #1a3330;
+  --color-danger: #e07a68;
+  --color-danger-dim: #3a221c;
+  --color-border: #2a3238;
+  --color-paper: #f3f0e8;
+  --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.875rem;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html,
+  body {
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+  }
+
+  ::selection {
+    background: var(--color-accent-dim);
+    color: var(--color-fg);
+  }
+}

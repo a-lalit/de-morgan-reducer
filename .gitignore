@@ -1,0 +1,16 @@
+AGENTS.md
+node_modules/
+dist/
+.output/
+.grok/
+.vercel/
+.tanstack/
+artifacts/
+screenshots/
+public/__grok/
+__pycache__/
+*.pyc
+.node_modules.lock
+.env
+.env.*
+*.log
